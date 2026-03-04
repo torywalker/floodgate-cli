@@ -1,0 +1,20 @@
+{
+  "name": "floodgate-cli",
+  "version": "1.0.0",
+  "description": "Interactive CLI for load testing URLs",
+  "type": "module",
+  "bin": {
+    "floodgate": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "blessed-contrib": "^4.11.0",
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "inquirer": "^9.3.0",
+    "p-limit": "^6.1.0"
+  }
+}
